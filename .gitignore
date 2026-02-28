@@ -1,0 +1,61 @@
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- Git / local tooling ----
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Keep docker compose secret env out of git
+.env.docker
+
+# ---- Logs / temp ----
+*.log
+*.pid
+*.tmp
+tmp/
+temp/
+
+# ---- Root runtime artifacts ----
+pgdata/
+redisdata/
+
+# ---- Backend (Laravel) ----
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/vendor/
+backend/node_modules/
+backend/storage/*.key
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
+backend/bootstrap/cache/*.json
+backend/public/storage
+backend/.phpunit.result.cache
+
+# ---- Frontend (React/Vite) ----
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Docker / compose overrides ----
+docker-compose.override.yml
